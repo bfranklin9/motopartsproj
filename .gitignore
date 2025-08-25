@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.log
+.ipynb_checkpoints/
+
+# venvs
+.venv/
+venv/
+env/
+ENV/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Env files (do not commit secrets) ---
+.env
+*.env
+.env.*
+
+# --- Caches ---
+*.cache
+.cache/
+
+# --- Node/Worker build caches (if any) ---
+dist/
+node_modules/
+
